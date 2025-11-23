@@ -1,0 +1,48 @@
+~~~~~~~~~~EXPENSE MANAGER~~~~~~~~~~
+
+PROBLEM STATEMENT:
+Users often lack a simple and efficient way to record and track their daily expenses. Without a proper tracking tool, financial management becomes difficult, leading to overspending and lack of budgeting.
+Therefore, a basic system is required that allows users to:
+Record expenses easily
+Store the data safely
+View previous expenses
+Calculate the total amount spent
+This project aims to provide such a solution.
+
+SCOPE OF THE PROJECT:
+The scope of the Expense Manager project covers the development of a basic, user-friendly system that helps individuals record and manage their daily financial activities.
+The project focuses on providing essential features necessary for simple expense tracking without the complexity of advanced budgeting tools or database systems.
+The system allows users to add expense entries, categorize them, view all recorded transactions, and calculate total expenditure. 
+The scope also includes the use of modular programming practices, file handling, and command-line interaction to ensure clarity and maintainability.
+
+TARGET USERS:
+The Expense Manager is designed for a wide range of users who need a simple and efficient way to monitor their daily spending.
+ The primary target users include:
+ 1. students;
+ Students who want to manage pocket money or monthly allowances
+ Users looking for a straightforward tool without complex budgeting features
+ 2.working professionals;
+ Employees who want to track daily personal expenses.
+ Individuals aiming to maintain better financial discipline
+ 3.homemakers;
+ Users who want a quick way to record daily costs such as groceries, utilities, and shopping.
+ 4.beginners in programming;
+ Students learning file handling, functions, and data structures in Python.
+
+ HIGH LEVEL FEATURES;
+ The Expense Manager project includes the following major features that define its core functionality:
+1. Add New Expense
+Allows users to input expense details such as date, category, and amount
+Automatically stores the entry in a JSON file for persistent data saving
+2. View All Expenses
+Displays all previously recorded expenses in a clean, readable format
+Helps users review their spending history at any time
+3. Calculate Total Expenditure
+Automatically sums all stored expenses
+Provides a quick overview of total money spent
+4. Persistent Data Storage
+Uses a JSON file (expenses.json) to securely save all entries
+Data remains available even after restarting the program
+5. Simple and User-Friendly Interface
+Menu-driven command-line interface
+Easy to use for beginners and non-technical users
